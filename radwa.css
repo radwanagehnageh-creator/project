@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+}
+
+.nav-btns button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 60px;
+}
+
+.hero h1 span {
+  color: #2563eb;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.primary {
+  background: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+}
+
+.secondary {
+  margin-left: 10px;
+  padding: 12px 20px;
+}
+
+/* FEATURES */
+.features {
+  text-align: center;
+  padding: 80px;
+}
+
+/* DISCOVER */
+.discover {
+  display: flex;
+  gap: 50px;
+  padding: 80px;
+}
+
+/* PRICING */
+.pricing {
+  text-align: center;
+  padding: 80px;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.plan {
+  border: 1px solid #ddd;
+  padding: 30px;
+  width: 250px;
+  border-radius: 10px;
+}
+
+.popular {
+  border: 2px solid #2563eb;
+}
+
+/* CONTACT */
+.contact {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
